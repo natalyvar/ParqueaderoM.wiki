@@ -1,0 +1,31 @@
+## Ingreso
+
+| Campo| Información|
+| -----| ---- |
+| Autor | Nataly Vargas - 19-05-2022 |
+| Nombre | Ingreso |
+| Descripción | Hacer un registro para ingresar un máximo de 30 motos, se debe ingresar la fecha, hora, placa y la identificación del conductor para generar el cupo. |
+| Datos entrada| Identificación, placa, fecha y hora de ingreso. |
+| Datos salida| Mensaje "Su moto se registro exitosamente" |
+| Actor | usuario |
+| Requerimiento  base  | RQ01|
+| Precondiciones  | N/A|
+| Postcondiciones | N/A |
+| Mockup|![image](https://user-images.githubusercontent.com/102613047/170388149-3798b773-a0b2-42a7-9cfb-79c2c34743f5.png))|
+
+
+## Flujo
+
+| Actor | Sistema|
+| -----| ---- |
+| 1. Registrar los datos entrada que son placa, fecha, hora e identificación |  |
+| 2. Hacer click sobre botón "Guardar"| 3. Validar que los datos no estén vacíos  |
+
+
+## Excepciones
+
+| Paso | Solución|
+| -----| ---- |
+| 3. Los datos no son vacíos | 3.1. No almaceno  |
+|  | 3.2. Mensaje en pantalla "Datos vacíos"|
+|  | 3.3. Volver a la pantalla de Registro|
