@@ -13,3 +13,5 @@ Elaborado por: Nataly Vargas.
 Elaborado para: Giovanny Briceño.
 
 Elaborado en: Universidad Central.
+|nombre | codigo |
+|--------|-------|
