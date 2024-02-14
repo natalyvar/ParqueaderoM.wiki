@@ -14,4 +14,6 @@ Elaborado para: Giovanny Briceño.
 
 Elaborado en: Universidad Central.
 |nombre | codigo |
+|-------|---------|
+|casa | 01 |
 |--------|-------|
